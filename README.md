@@ -1,4 +1,4 @@
-# Simon Says (Class 12 Project)
+# Simon Says
 
 This is a simple implementation of the classic "Simon Says" memory game, created as a project in class 12th.
 
